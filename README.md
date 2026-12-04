@@ -4,8 +4,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>
-
+<em>
 I am a Full Stack Web Developer passionate about building scalable, efficient, and user centered applications. I have strong experience developing modern web solutions using HTML, CSS, JavaScript, React.js, Vue.js, Material UI, PHP, Laravel, MySQL, PostgreSQL, and Postman, with a focus on clean architecture, maintainable code, and performance.
 
 My programming background includes Python, Java, and C, providing a solid foundation in software engineering and low-level programming concepts. I also have a strong understanding of data structures, algorithms, and problem-solving techniques, including graph algorithms such as BFS, DFS, and Dijkstra's algorithm.
