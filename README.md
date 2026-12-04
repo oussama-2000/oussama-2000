@@ -50,11 +50,3 @@
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=oussama-2000&theme=github-dark&mode=dark" />
   <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=oussama-2000&theme=github-dark&mode=dark" />
 </picture>
-
-
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Oussama Amkhou · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
