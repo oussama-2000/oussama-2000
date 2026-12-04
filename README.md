@@ -1,99 +1,52 @@
-<h1 align="center">Hi 👋, I'm oussama</h1>
+## Delivery pipeline
 
-
-<h3 align="center">Welcome to my GitHub! I’m oussama, a passionate developer exploring full stack development, and open source projects</h3>
 <p align="center">
-  <img src="https://badge.mediaplus.ma/starryblue/oamkhou" alt="oamkhou's 42 stats" />
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=oussama-2000"><img src="https://www.gitskins.com/api/section/hero?username=oussama-2000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163328646%3Fv%3D4" alt="oussama-2000 hero visual" /></a>
 </p>
 
-- All of my projects are available at <a href="https://oussamaamkhou.com/" target="blank">my portfolio</a>
+**Oussama Amkhou** · Frontend or full-stack engineer
 
-- How to reach me **oamkhou@gmail.com**
+## Operating principles
 
-- Know about my experiences <a href="https://linkedin.com/in/oussama-amkhou-87a82b2ba" target="blank" > my experiences </a>
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = remote
+PUBLIC_REPOS = 20
+COMMUNITY   = 7 followers</code></pre>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/oussama-amkhou-87a82b2ba" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/oussama-amkhou-87a82b2ba" height="30" width="40" /></a>
-<a href="https://www.instagram.com/amk.oussama/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/amk.oussama/" height="30" width="40" /></a>
+Building useful things and learning in public.
+
+## Uptime in motion
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=oussama-2000&theme=github-dark" alt="oussama-2000 contribution activity" />
 </p>
 
-<h2 align="left">Languages and Tools:</h2>
+## Service signals
 
-### 🖥️ Frontend
-<p align="left">
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a>
-  <a href="https://redux.js.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> 
-  </a>
-  <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> 
-  </a>
-  <a href="https://mui.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/materialui/materialui-original.svg" alt="mui" width="40" height="40"/> 
-  </a>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=oussama-2000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163328646%3Fv%3D4" alt="oussama-2000 stats visual" />
 </p>
 
-### ⚙️ Backend
-<p align="left">
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> 
-  </a>
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Laravel.svg/985px-Laravel.svg.png" alt="laravel" width="40" height="40"/> 
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a>
+<p><code>173 contributions</code> · <code>0 day streak</code></p>
+
+## Infrastructure shipped
+
+- **[oussama-2000](https://github.com/oussama-2000/oussama-2000)** — 👋 Welcome to my GitHub! I’m oussama, a passionate developer exploring full-stack development, and open-source projects. · ⭐ 0
+
+## Platform toolkit
+
+<p><code>oussama-2000@github:~$ toolbox --list</code></p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=oussama-2000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163328646%3Fv%3D4" alt="oussama-2000 stack visual" />
 </p>
 
-### 🗄️ Database
-<p align="left">
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> 
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> 
-  </a>
+## Keep it moving
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=oussama-2000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163328646%3Fv%3D4" alt="oussama-2000 social visual" />
 </p>
 
-### 🛠️ DevOps & Tools
-<p align="left">
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> 
-  </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> 
-  </a>
-</p>
+<a href="https://github.com/oussama-2000">GitHub</a>
 
-### 🎨 Design & Others
-<p align="left">
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> 
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> 
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> 
-  </a>
-</p>
-<img align="right" width=100 src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYXk1czY0bzlpeDRrN3J6bjhoYzdicWRiZDdzcnl1bnNuZ3o2aGV1aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zOvBKUUEERdNm/giphy.gif"  />
+<p align="center"><sub>Oussama Amkhou · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=oussama-2000">GitSkins</a></sub></p>
