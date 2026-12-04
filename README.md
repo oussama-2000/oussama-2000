@@ -8,10 +8,7 @@
 
 
 ## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=oussama-2000&theme=github-dark&mode=dark" alt="oussama-2000's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=oussama-2000&theme=nightowl&hide_border=true&cache_seconds=86400" alt="oussama-2000's GitHub Streak" width="49%" />
-</p>
+
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=oussama-2000&theme=github-dark&mode=dark" alt="Top Languages" />
@@ -19,9 +16,7 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=oussama-2000&theme=github-dark&mode=dark" alt="Oussama Amkhou's GitHub Trophies" />
 </p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=oussama-2000&theme=github-dark&mode=dark" alt="oussama-2000's Activity Graph" />
-</p>
+
 
 
 
